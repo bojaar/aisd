@@ -1,1 +1,1 @@
-### Algorytmy i Struktury danych
+### Daniel Bojarski
